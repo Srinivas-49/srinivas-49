@@ -1,116 +1,50 @@
-# 👋 Srinivas Reddy Medagam
+# Hi, I'm Srinivasa Reddy 👋
+### Azure Databricks Data Engineer · PySpark · Delta Lake · Streaming CDC
 
-### 🎓 Data Science | ☁️ Cloud & Data Engineering | 🤖 Artificial Intelligence
+I build data pipelines that **stay correct when things go wrong**: a job fails halfway, events arrive late or twice, or a source sends a bad file.
 
-I am a Data Science postgraduate at **Teesside University, United Kingdom**, with an undergraduate background in Computer Science and Engineering.
-
-My interests lie at the intersection of **data engineering, distributed computing, cloud infrastructure, and artificial intelligence**. I am particularly interested in how modern data systems are designed and engineered to support large-scale information processing, analytical workloads, and intelligent applications.
-
-My technical background encompasses programming, data processing frameworks, cloud platforms, data architecture, and emerging AI technologies. I have explored technologies across the **Microsoft Azure and AWS ecosystems**, alongside Python, SQL, Apache Spark, PySpark, Databricks, Delta Lake, and Generative AI.
-
-I approach technology with an emphasis on understanding underlying principles, evaluating architectural approaches, and translating technical concepts into practical solutions. My goal is to develop robust engineering capabilities and contribute to the design of scalable, reliable, and intelligent data systems.
+📍 Middlesbrough, UK · open to Data Engineering roles across the UK (permanent or contract), available from January
+📫 [LinkedIn](<your-linkedin-url>) · srinivasareddymedagam1234@gmail.com
 
 ---
 
-## 🎓 Academic Background
+## 🚀 Featured projects
 
-**🎓 Master of Science — Data Science**  
-🏛️ Teesside University | United Kingdom  
-📅 2024–2026
+### [ShopStream: Real-Time CDC Lakehouse]
+`Azure Databricks` `Lakeflow/DLT` `Delta Lake` `Kafka` `Event Hubs` `Debezium` `Unity Catalog`
+- Ingests **2.65M records** from 6 batch and streaming sources in a 16-task Lakeflow job
+- Applies **849K CDC events** in source order with idempotent MERGE: **0 duplicate keys, 0 overlapping SCD2 periods**
+- A **1.33M-event replay changed 0 rows**, so retries and late data can't corrupt history
+- Streaming windows, Unity Catalog masking, recovery drills, Delta Sharing, CI/CD with Asset Bundles
 
-**🎓 Bachelor of Technology — Computer Science and Engineering**  
-📅 2020–2024
-
----
-
-## ⚙️ Technical Competencies
-
-### 💻 Programming & Data Processing
-- Python
-- SQL
-- Apache Spark
-- PySpark
-- Spark SQL
-- Distributed Data Processing
-
-### ☁️ Cloud Computing
-- **🔷 Microsoft Azure:** Azure Data Factory, Azure Data Lake Storage Gen2, Azure Databricks
-- **🟠 Amazon Web Services (AWS):** Familiarity with cloud computing fundamentals, storage concepts, and data-related services
-
-### 🔄 Data Engineering & Platforms
-- ETL and ELT Workflows
-- Data Ingestion and Transformation
-- Data Integration and Pipeline Design
-- Databricks
-- Delta Lake
-- Unity Catalog
-
-### 🏗️ Data Architecture & Engineering Patterns
-- Data Warehouse Architecture
-- Data Lake Architecture
-- Lakehouse Architecture
-- Medallion Architecture
-- Lambda Architecture
-- Kappa Architecture
-- Bronze, Silver, and Gold Data Layers
-- Batch and Distributed Processing
-
-### 🤖 Artificial Intelligence & Emerging Technologies
-- Generative Artificial Intelligence
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Embedding Models
-- Vector Databases
-- AI-Integrated Data Applications
-
-### 🛠️ Development Environment & Tools
-- Git and GitHub
-- Jupyter Notebook
-- Visual Studio Code
+### [CareSync: Metadata-Driven ETL Framework]
+`Azure Data Factory` `Databricks` `PySpark` `Unity Catalog`
+- One YAML entry defines a table's load rules, keys, quality checks and PII tags; one ADF pipeline runs every table
+- FULL, APPEND, MERGE and SCD2 loaders; a **150,519-row load reconciled to the exact row**
+- **21 data quality rules**, a circuit breaker for corrupt files, PII masking and **85 automated tests** in CI
 
 ---
 
-## 🔬 Technical Focus Areas
-
-### ☁️ Cloud-Native Data Engineering
-Understanding cloud-based data ecosystems, scalable storage, data orchestration, and distributed processing.
-
-### 🏛️ Modern Data Architecture
-Exploring architectural patterns for organizing, processing, governing, and delivering data across analytical platforms.
-
-### ⚡ Big Data & Distributed Computing
-Developing knowledge of distributed processing principles and large-scale data transformation using Apache Spark and PySpark.
-
-### 🗄️ Data Platforms & Lakehouse Technologies
-Exploring the integration of data lakes, analytical systems, Delta Lake, and modern data governance capabilities.
-
-### 🧠 Generative AI & Intelligent Systems
-Investigating how LLMs, embeddings, vector search, and RAG architectures can be integrated into data-driven applications.
+## 🏭 In production (Inference Labs)
+- ⏱️ Cut a **250–300 GB/day** workload from **90 to 48 minutes** with incremental Delta MERGE
+- 📊 Kept **99.5%** of Power BI refreshes on time by fixing skew and slow Spark jobs
+- 🔁 Moved **25+ production tables** to Azure DevOps CI/CD with zero major SLA breaches
 
 ---
 
-## 🎯 Professional Interests
+## 🛠️ Stack
+**Platform:** Azure Databricks · Delta Lake · Unity Catalog · Lakeflow/DLT · Auto Loader
+**Processing:** PySpark · Spark SQL · Structured Streaming · Kafka · Event Hubs · Debezium
+**Azure:** Data Factory · ADLS Gen2 · Synapse · Key Vault · Azure SQL
+**Engineering:** Python · SQL/T-SQL · Git · Azure DevOps · GitHub Actions · Asset Bundles · Docker · pytest
+**Serving:** Power BI · Databricks SQL
 
-I am actively pursuing graduate and entry-level opportunities in:
+## 🧭 How I work
+- **Correctness first:** idempotent MERGE, ordered CDC, quarantine, row-level reconciliation
+- **Performance with evidence:** measure in the Spark UI, then tune (skew salting, clustering, broadcast joins)
+- **Production discipline:** CI/CD, automated tests, monitoring and recovery runbooks
 
-- ☁️ Azure Data Engineering
-- 🌐 Cloud Data Engineering
-- ⚡ Big Data Engineering
-- 🔄 Data Engineering
-- 🤖 AI Engineering
-- 📊 Data Science
-
-I am particularly interested in environments that value sound engineering principles, analytical problem-solving, continuous technical development, and the practical application of emerging technologies.
-
----
-
-## 🌐 Connect With Me
-
-- 💼 **LinkedIn:** [Srinivas Reddy Medagam](https://www.linkedin.com/in/srinivasareddy-medagam)
-- 💻 **GitHub:** [srinivas-49](https://github.com/srinivas-49)
-
----
-
-<p align="center">
-  <i>✨ Engineering with curiosity. Learning with purpose. Building with precision.</i>
-</p>
+## 🎓 Certifications & education
+- Microsoft Certified: Azure Databricks Data Engineer Associate (DP-750)
+- Databricks Certified Associate Developer for Apache Spark
+- MSc Data Science (Distinction), Teesside University
