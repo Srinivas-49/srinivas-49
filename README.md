@@ -26,7 +26,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 
 ---
 
-## 🏭 In production (Hexaware Technologies · Data Engineer (Associate), Jun 2023 – Aug 2024; Data Engineer Intern, Jan – Jun 2023)
+## 🏭 In production (Hexaware Technologies · Data Engineer, Jun 2023 – Aug 2024; Data Engineer Intern, Jan – Jun 2023)
 - ⏱️ Redesigned a **250–300 GB/day** full reload as incremental CDC with Delta MERGE: **47% faster (90 → 48 min)**
 - 🔌 Onboarded **15+ feeds from 8+ sources** through a metadata-driven ADF framework, using configuration only
 - 📊 Kept **99%+** of Power BI refreshes on time for **50+ stakeholders** by tuning skewed Spark jobs
