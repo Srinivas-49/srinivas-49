@@ -25,7 +25,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 
 ---
 
-## 🏭 In production (Inference Labs)
+## 🏭 In production (Hexaware Technologies · Associate Data Engineer, Jun 2023 – Aug 2024; Data Engineer Intern, Jan – Jun 2023)
 - ⏱️ Cut a **250–300 GB/day** workload from **90 to 48 minutes** with incremental Delta MERGE
 - 📊 Kept **99.5%** of Power BI refreshes on time by fixing skew and slow Spark jobs
 - 🔁 Moved **25+ production tables** to Azure DevOps CI/CD with zero major SLA breaches
