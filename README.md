@@ -4,7 +4,7 @@
 I build data pipelines that **stay correct when things go wrong**: a job fails halfway, events arrive late or twice, or a source sends a bad file.
 
 📍 Middlesbrough, UK · open to Data Engineering roles across the UK (permanent or contract), available from January
-📫 [LinkedIn](<your-linkedin-url>) · srinivasareddymedagam1234@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/srinivasareddy-medagam) · srinivasareddymedagam1234@gmail.com
 
 ---
 
@@ -22,13 +22,15 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 - One YAML entry defines a table's load rules, keys, quality checks and PII tags; one ADF pipeline runs every table
 - FULL, APPEND, MERGE and SCD2 loaders; a **150,519-row load reconciled to the exact row**
 - **21 data quality rules**, a circuit breaker for corrupt files, PII masking and **85 automated tests** in CI
+- A RAG assistant on Azure OpenAI answers questions with cited sources (hybrid keyword + vector search)
 
 ---
 
-## 🏭 In production (Hexaware Technologies · Associate Data Engineer, Jun 2023 – Aug 2024; Data Engineer Intern, Jan – Jun 2023)
-- ⏱️ Cut a **250–300 GB/day** workload from **90 to 48 minutes** with incremental Delta MERGE
-- 📊 Kept **99.5%** of Power BI refreshes on time by fixing skew and slow Spark jobs
-- 🔁 Moved **25+ production tables** to Azure DevOps CI/CD with zero major SLA breaches
+## 🏭 In production (Hexaware Technologies · Data Engineer (Associate), Jun 2023 – Aug 2024; Data Engineer Intern, Jan – Jun 2023)
+- ⏱️ Redesigned a **250–300 GB/day** full reload as incremental CDC with Delta MERGE: **47% faster (90 → 48 min)**
+- 🔌 Onboarded **15+ feeds from 8+ sources** through a metadata-driven ADF framework, using configuration only
+- 📊 Kept **99%+** of Power BI refreshes on time for **50+ stakeholders** by tuning skewed Spark jobs
+- 🔁 Released **30+ production tables** through Azure DevOps CI/CD with zero deployment-related SLA breaches
 
 ---
 
@@ -47,4 +49,5 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 ## 🎓 Certifications & education
 - Microsoft Certified: Azure Databricks Data Engineer Associate (DP-750)
 - Databricks Certified Associate Developer for Apache Spark
+- AWS Certified Data Engineer – Associate
 - MSc Data Science (Distinction), Teesside University
