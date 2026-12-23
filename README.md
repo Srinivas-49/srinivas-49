@@ -28,7 +28,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 
 ## 🚀 Featured projects
 
-> Every featured project ships with a **principal-level system design doc** (`docs/SYSTEM_DESIGN.md`) covering SLOs, capacity planning, consistency model, failure-mode analysis, STRIDE threat model, scaling roadmap and trade-offs.
+> Every featured project ships with a **full system design doc** (`docs/SYSTEM_DESIGN.md`) covering SLOs, capacity planning, consistency model, failure-mode analysis, STRIDE threat model, scaling roadmap and trade-offs.
 
 <table>
 <tr>
