@@ -8,7 +8,7 @@
   <a href="mailto:srinivasareddymedagam1234@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I build data pipelines that **stay correct when things go wrong**: a job fails halfway, events arrive late or twice, or a source sends a bad file. I have **2 years of commercial experience at Hexaware Technologies** building Azure Databricks lakehouses, and an **MSc in Data Science (Distinction)**.
+I build data pipelines that **stay correct when things go wrong**: a job fails halfway, events arrive late or twice, or a source sends a bad file. I spent **1.5+ years as a Data Engineer at Hexaware Technologies** (after a 6-month internship) building Azure Databricks lakehouses, and hold an **MSc in Data Science (Distinction)**.
 
 📍 Middlesbrough, UK · open to Data Engineering roles across the UK (permanent or contract) · **available immediately**
 
