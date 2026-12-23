@@ -28,6 +28,8 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 
 ## 🚀 Featured projects
 
+> Every featured project ships with a **principal-level system design doc** (`docs/SYSTEM_DESIGN.md`) covering SLOs, capacity planning, consistency model, failure-mode analysis, STRIDE threat model, scaling roadmap and trade-offs.
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -35,6 +37,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 ### [ShopStream: Real-Time CDC Lakehouse](https://github.com/Srinivas-49/ShopStream-Real-Time-E-Commerce-CDC-Lakehouse-on-Azure-Databricks)
 `Azure Databricks` `Lakeflow` `Kafka` `Event Hubs` `Debezium` `Unity Catalog`
 
+- 📐 [System design](https://github.com/Srinivas-49/ShopStream-Real-Time-E-Commerce-CDC-Lakehouse-on-Azure-Databricks/blob/HEAD/docs/SYSTEM_DESIGN.md)
 - **5.1M CDC events** applied at ~389K events/s with **0 mismatches**
 - **Replay changed 0 rows**: retries and late data can't corrupt history
 - SCD2 on 1M customers, streaming windows, Asset Bundles CI/CD
@@ -45,6 +48,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 ### [CareSync: Metadata-Driven Lakehouse](https://github.com/Srinivas-49/caresync-metadata-driven-lakehouse)
 `Azure Data Factory` `Databricks` `PySpark` `Unity Catalog`
 
+- 📐 [System design](https://github.com/Srinivas-49/caresync-metadata-driven-lakehouse/blob/HEAD/docs/SYSTEM_DESIGN.md)
 - One YAML entry per table; one ADF pipeline runs them all
 - FULL / APPEND / MERGE / SCD2 loaders; **150,519 rows reconciled exactly**
 - **21 DQ rules**, circuit breaker, PII masking, **85 tests** in CI
@@ -57,6 +61,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 ### [Metadata-Driven Retrieval Platform (RAG)](https://github.com/Srinivas-49/metadata-driven-ai-streaming-platform)
 `Delta Lake` `Hybrid search` `RRF` `Azure AI Search`
 
+- 📐 [System design](https://github.com/Srinivas-49/metadata-driven-ai-streaming-platform/blob/HEAD/docs/SYSTEM_DESIGN.md)
 - Crossref / Europe PMC / OpenAlex ingestion with SHA-256 provenance
 - Lexical + vector retrieval, permission allowlist, cited answers or abstention
 - Offline evaluation in CI: recall, MRR, leakage checks
@@ -67,6 +72,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 ### [Lakeflow Medallion ETL](https://github.com/Srinivas-49/databricks-lakeflow-medallion-etl)
 `Lakeflow / DLT` `Auto Loader` `SCD1/SCD2` `Workflows`
 
+- 📐 [System design](https://github.com/Srinivas-49/databricks-lakeflow-medallion-etl/blob/HEAD/docs/SYSTEM_DESIGN.md)
 - Event-driven pipeline started by a **file-arrival trigger**
 - Append flows, `apply_changes` SCD2, data quality expectations
 - 11 tables in 1 min 43 s; 7.5M records in Silver
@@ -79,6 +85,7 @@ I build data pipelines that **stay correct when things go wrong**: a job fails h
 ### [Enterprise Azure Databricks Lakehouse](https://github.com/Srinivas-49/enterprise-azure-databricks-lakehouse)
 `Data contracts` `Quarantine` `Bicep` `Azure DevOps`
 
+- 📐 [System design](https://github.com/Srinivas-49/enterprise-azure-databricks-lakehouse/blob/HEAD/docs/SYSTEM_DESIGN.md)
 - Three-source Gold with payment reconciliation
 - 1.11M-row benchmark: 100K duplicates removed, 10K rows quarantined
 - NYC Open Data 311 + weather medallion notebooks
